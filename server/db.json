@@ -1,0 +1,53 @@
+{
+  "blogs": [
+    {
+      "title": "خواص زیره",
+      "content": "شرکت زیره ایرانیان ب هدف تولید با کیفیت ترین زیره توسعه یافته است\n",
+      "date": "2026-05-20T13:47:03.437Z",
+      "id": "aUQEi1fH0UU",
+      "user": "ARjanIVWeuK-GdlCTFBo4",
+      "reactions": {
+        "like": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      }
+    },
+    {
+      "id": "Lb7fRdgpFkQ",
+      "title": "sc",
+      "content": "d",
+      "date": "2026-05-26T14:32:27.356Z",
+      "user": "KhkLtWPi2ps",
+      "reactions": {
+        "like": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "ARjanIVWeuK-GdlCTFBo4",
+      "fullname": "مجتبی یوسفی"
+    },
+    {
+      "id": "n4Ta3gbb83c",
+      "fullname": "زهرا پورسلطانی"
+    },
+    {
+      "id": "OxrTi_eeJMc",
+      "fullname": "gg"
+    },
+    {
+      "id": "t0ufMilV8v4",
+      "fullname": "سسس"
+    },
+    {
+      "id": "PhMQ5SFlLKs",
+      "fullname": "sdv"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
